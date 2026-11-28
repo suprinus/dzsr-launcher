@@ -60,6 +60,18 @@
       "tags": [
         "DZST"
       ]
+    },
+    {
+      "id": "dzst-8082",
+      "name": "",
+      "host": "38.242.195.205",
+      "httpPort": 8082,
+      "cmJoinUrl": "https://acstuff.club/s/q:race/online/join?ip=38.242.195.205&httpPort=8082",
+      "region": "EU",
+      "description": "Serveur DZST (voitures protégées DZST Models)",
+      "tags": [
+        "DZST"
+      ]
     }
   ],
   "content": {

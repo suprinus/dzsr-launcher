@@ -3,16 +3,16 @@
   "motd": "Bienvenue sur DZST !",
   "news": [
     {
-      "title": "Le launcher DZSR est disponible",
+      "title": "Le launcher DZST est disponible",
       "date": "31/10/2026",
       "body": "Il installe tout seul les voitures du serveur et vérifie Custom Shaders Patch. Un souci ? Passe sur le Discord.",
       "url": "https://discord.gg/CFwDj5xVVb"
     }
   ],
   "launcher": {
-    "version": "1.0.7",
-    "url": "https://github.com/suprinus/dzsr-launcher/releases/download/launcher-v1.0.7/ServerLauncher.exe",
-    "sha256": "249a3972eb93d26beac1b0993ead2498812a0f6eef9e0fe7bee132585de11fca",
+    "version": "1.0.9",
+    "url": "https://github.com/suprinus/dzsr-launcher/releases/download/launcher-v1.0.9/ServerLauncher.exe",
+    "sha256": "b9ffa436e3579efde3f92edaa75db1b5a5b2c0fb2524b08335e6589958799444",
     "notes": "Ma musique : Lecteur multimedia Windows, Spotify, VLC... captes en plus du navigateur."
   },
   "csp": {

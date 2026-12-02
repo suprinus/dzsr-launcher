@@ -10,9 +10,9 @@
     }
   ],
   "launcher": {
-    "version": "1.0.7",
-    "url": "https://github.com/suprinus/dzsr-launcher/releases/download/launcher-v1.0.7/ServerLauncher.exe",
-    "sha256": "ac434f66b323f69323a6ac6b2e5f5800eb8763b00e62d3f48b9cfb54a844b9da",
+    "version": "1.0.8",
+    "url": "https://github.com/suprinus/dzsr-launcher/releases/download/launcher-v1.0.8/ServerLauncher.exe",
+    "sha256": "addff8f6154cf121be289c8fce8d367970e2cedc98c42a5bf10eb32171737c25",
     "notes": "Ma musique : Lecteur multimedia Windows, Spotify, VLC... captes en plus du navigateur."
   },
   "csp": {

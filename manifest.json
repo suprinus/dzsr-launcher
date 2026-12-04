@@ -10,9 +10,9 @@
     }
   ],
   "launcher": {
-    "version": "1.0.9",
-    "url": "https://github.com/suprinus/dzsr-launcher/releases/download/launcher-v1.0.9/ServerLauncher.exe",
-    "sha256": "b9ffa436e3579efde3f92edaa75db1b5a5b2c0fb2524b08335e6589958799444",
+    "version": "1.0.10",
+    "url": "https://github.com/suprinus/dzsr-launcher/releases/download/launcher-v1.0.10/ServerLauncher.exe",
+    "sha256": "a5afc864d350cdfe4061b6e1a7c8f85c15380acea97e0e8032e6e781e29c1745",
     "notes": "Ma musique : Lecteur multimedia Windows, Spotify, VLC... captes en plus du navigateur."
   },
   "csp": {
@@ -123,6 +123,12 @@
         "sha256": "5e6dd04f429610000698dfdc7ab5d6c169f8ca08c7a2b4a7bd97bb5b742763dd",
         "size": 178470149,
         "version": "3.0"
+      },
+      "DZST_Golf_r_2012": {
+        "url": "https://github.com/suprinus/dzsr-launcher/releases/download/content-v1/DZST_Golf_r_2012.zip",
+        "sha256": "814b973c1ab2a0338ef29734f2744fbb95703d4d93cde4f8c1230e488c311cb2",
+        "size": 352214005,
+        "version": "3.1"
       }
     },
     "tracks": {}

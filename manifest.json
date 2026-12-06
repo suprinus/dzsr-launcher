@@ -114,9 +114,9 @@
       },
       "DZST_Seat_cupra_2016_v2": {
         "url": "https://github.com/suprinus/dzsr-launcher/releases/download/content-v1/DZST_Seat_cupra_2016_v2.zip",
-        "sha256": "455ba175264722318acee84665e965a701302c1fe95230835659f654fb68d94c",
-        "size": 114708736,
-        "version": "3.0.1"
+        "sha256": "3d4446ae565fb049db046e4345db51e141bf0e52e02bb91631ff872ff815fc46",
+        "size": 79300899,
+        "version": "3.0.2"
       },
       "DZST_Fiat_Doblo_2025": {
         "url": "https://github.com/suprinus/dzsr-launcher/releases/download/content-v1/DZST_Fiat_Doblo_2025.zip",

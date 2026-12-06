@@ -84,6 +84,18 @@
       "tags": [
         "DZST"
       ]
+    },
+    {
+      "id": "local-samy",
+      "name": "",
+      "host": "127.0.0.1",
+      "httpPort": 8081,
+      "cmJoinUrl": "https://acstuff.club/s/q:race/online/join?ip=127.0.0.1&httpPort=8081",
+      "region": "EU",
+      "description": "local samy serv test",
+      "tags": [
+        "DZST"
+      ]
     }
   ],
   "content": {

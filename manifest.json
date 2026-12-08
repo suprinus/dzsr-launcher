@@ -96,6 +96,18 @@
       "tags": [
         "DZST"
       ]
+    },
+    {
+      "id": "dzst-test-8090",
+      "name": "",
+      "host": "38.242.195.205",
+      "httpPort": 8090,
+      "cmJoinUrl": "https://acstuff.club/s/q:race/online/join?ip=38.242.195.205&httpPort=8090",
+      "region": "EU",
+      "description": "TEST — voitures protégées (à retirer après)",
+      "tags": [
+        "DZST"
+      ]
     }
   ],
   "content": {
